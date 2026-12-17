@@ -1,3 +1,5 @@
+import math
+
 # Building data from the CrushCampus Northrop scene
 # Player starts near Coffman Memorial Union.
 
@@ -16,3 +18,17 @@ print("Available buildings:")
 
 for building in buildings:
     print(building["name"], "-", building["required_breaks"], "breaks,", building["collapse_xp"], "XP")
+
+
+def calculate_efficiency(player, building):
+    distance = math.dist(player, (building["x"], building["z"]))
+    travel_time = distance / 5
+    break_time = building["required_breaks"] * 2
+    total_time = travel_time + break_time
+    return building["collapse_xp"] * 60 / total_time
+
+
+print("\nBuilding efficiency:")
+for building in buildings:
+    efficiency = calculate_efficiency(player_pos, building)
+    print(building["name"], "-", round(efficiency), "XP/min")
