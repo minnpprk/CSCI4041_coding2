@@ -32,3 +32,22 @@ print("\nBuilding efficiency:")
 for building in buildings:
     efficiency = calculate_efficiency(player_pos, building)
     print(building["name"], "-", round(efficiency), "XP/min")
+
+def select_best_target(player, buildings):
+    best = None
+    best_efficiency = -1
+
+    for building in buildings:
+        efficiency = calculate_efficiency(player, building)
+        if efficiency > best_efficiency:
+            best = building
+            best_efficiency = efficiency
+
+    return best
+
+
+best = select_best_target(player_pos, buildings)
+
+if best is not None:
+    print("\nRecommended target:", best["name"])
+    print("Efficiency:", round(calculate_efficiency(player_pos, best)), "XP/min")
