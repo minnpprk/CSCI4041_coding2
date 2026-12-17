@@ -1,13 +1,14 @@
-# Sample building data for the CrushCampus greedy project
-# The positions and XP values are examples for testing.
+# Building data from the CrushCampus Northrop scene
+# Player starts near Coffman Memorial Union.
 
-player_pos = (0, 0)
+player_pos = (16.0, -139.99)
 
 buildings = [
-    {"name": "Ford Hall", "x": 12, "z": 10, "required_breaks": 20, "collapse_xp": 60},
-    {"name": "Northrop", "x": 40, "z": 18, "required_breaks": 39, "collapse_xp": 150},
-    {"name": "Building C", "x": 8, "z": 25, "required_breaks": 28, "collapse_xp": 100},
-    {"name": "Building D", "x": 30, "z": 5, "required_breaks": 22, "collapse_xp": 60},
+    {"name": "Walter Library", "x": -28.964, "z": -46.5, "required_breaks": 35, "collapse_xp": 150},
+    {"name": "Tate Hall", "x": 28.572, "z": -46.04, "required_breaks": 40, "collapse_xp": 150},
+    {"name": "Johnston Hall", "x": -28.268, "z": -20.324, "required_breaks": 20, "collapse_xp": 60},
+    {"name": "Morrill Hall", "x": 28.268, "z": -20.236, "required_breaks": 23, "collapse_xp": 60},
+    {"name": "Northrop Memorial Auditorium", "x": 0.0, "z": 8.0, "required_breaks": 39, "collapse_xp": 150},
 ]
 
 print("Player position:", player_pos)
